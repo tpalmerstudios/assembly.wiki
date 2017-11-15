@@ -2,8 +2,8 @@
 ***
 This is the code we'll be looking at.
 `section .data
-        welcome db "Hello, World!",0x0a
-        welcomeLength equ $ - welcome
+    welcome db "Hello, World!",0x0a
+    welcomeLength equ $ - welcome
 
 section .text
 global  _start
