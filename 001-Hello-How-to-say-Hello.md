@@ -1,8 +1,7 @@
 # How to say Hello
 ***
 This is the code we'll be looking at.
-`
-section .data
+`section .data
         welcome db "Hello, World!",0x0a
         welcomeLength equ $ - welcome
 
@@ -17,6 +16,5 @@ _start:
         int 0x80
         mov rax, 1
         mov rbx, 0
-        int 0x80
-`
+        int 0x80`
 To start off, I'll assume you are using Linux, know how to use the basics of a terminal, etc. If not, I'll add a wiki page for that..
